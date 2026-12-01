@@ -20,6 +20,7 @@ původ: homebrew
 - Ve [[3. den|3. dni]] [[Bhartur]] popsal, že byla jedna ze šachet v [[Doly u Glensdale|dolech]] zapečetěna po střetu s impy.
 - Ve [[6. den|6. dni]] jsme na skupinu impů narazili za otevřenými dveřmi zakázané štoly. Jednomu se podařilo uprchnout do další místnosti.
 - V [[9. den|9. dni]] se při návratu z hlubin Sulthury objevili čtyři impové spolu s anonymním démonickým lordem.
+- Večer téhož dne vylezli další čtyři impové z portálů v portálové síni [[Doly u Glensdale|dolů]] spolu s juggernauty, sesilateli a ravagerem.
 
 ## Vazby
 
@@ -31,4 +32,4 @@ původ: homebrew
 
 - [[3. den]]: Bhartur zmínil dřívější střet v jedné ze šachet.
 - [[6. den]]: skupina impů v zakázané štole.
-- [[9. den]]: čtyři impové při návratu z hlubin Sulthury.
+- [[9. den]]: čtyři impové při návratu z hlubin Sulthury a další čtyři z portálů v dolech.

@@ -29,3 +29,4 @@ vztah: Spojenec
 - Ve [[3. den|3. dni]] jsme ji zachránili před [[Vexlin]]em.
 - [[Vexlin]] patřil k těm, kteří zabili její rodinu.
 - Ve [[4. den|4. dni]] nám poděkovala a popsala svůj sen z noci na třetí den.
+- Ve [[9. den|9. dni]] nám před výpravou do [[Doly u Glensdale|dolů]] přinesla na hostinu pečené koleno.

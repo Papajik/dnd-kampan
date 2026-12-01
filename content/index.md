@@ -8,20 +8,20 @@ Zápisky z kampaně kolem [[Glensdale]] - vesnice sevřené mezi doly, podivným
 
 _Po [[9. den]]_
 
-V hlubinách [[Sulthura|Sulthury]] jste Zhelxařiným zeleným krystalem uzavřeli trhlinu pod lávovým jezerem, porazili démonického lorda s impy a odnesli si podivnou krystalickou houbu. Umírající dračí samice vás před smrtí poprosila, abyste zachránili jejího druha u severního jezera. Portálem jste se vrátili do [[Glensdale]], kde vám [[Aberot Thalvar|Aberot]] ukázal čtyři hranice za strážné zabité v [[Doly u Glensdale|dolech]], vyprávěl o své minulosti a požádal vás o pomoc. Výměnou za účast na výpravě pustil z vězení [[Treja|Treju]] a vy jste šli k [[Henry]]mu nabrat síly před večerním sestupem do dolů.
+Po návratu ze [[Sulthura|Sulthury]] jste se s [[Aberot Thalvar|Aberotem]] a [[Treja|Trejou]] vydali do [[Doly u Glensdale|dolů]], kde se v portálové síni otevřelo několik portálů najednou a vyrazili z nich impové, juggernauti, sesilatelé a ravager. Po vítězství vám [[Ash]] prozradila, že za vším stojí [[Zathral]], pán šestého kruhu pekla, a vyluštěné jméno, které přečetl Aberot, otevřelo portál. Za ním jste se ocitli na plošině v nicotě před ohnivým stínem spoutaným třemi řetězy. Treja utekla zpátky a portál za ní zhasl. Pak se před vámi zjevila [[Ulzareth]] s ultimátem: buď ji osvobodíte, nebo k útěku použije vaše duše.
 
 ## Kde právě jsme
 
 - Poslední zapsaný den: [[9. den]]
-- Poslední velký zlom: uzavření trhliny pod [[Sulthura|Sulthurou]], smrt nemocné dračice a návrat k nové hrozbě v dolech
-- Aktuální centrum dění: [[Glensdale]] a [[Doly u Glensdale]]
+- Poslední velký zlom: portál z [[Doly u Glensdale|dolů]] nás zavedl na plošinu v nicotě, kde je spoutaný ohnivý stín a [[Ulzareth]] žádá o osvobození
+- Aktuální centrum dění: vězení za portálem v [[Doly u Glensdale|dolech]]
 
 ## Právě teď
 
 - [[Rozluštit grimoár z krypty]]: starý text z [[Krypta milenců|Krypty milenců]] stále neumíme přečíst
+- [[Vyšetřit vraždy v dolech]]: s [[Aberot Thalvar|Aberotem]] jsme za portálem z dolů; [[Treja]] utekla zpět a portál zhasl
+- [[Ulzareth]]: žádá o osvobození, jinak prý k útěku použije naše duše
 - [[Zázračná houba]]: ze [[Sulthura|Sulthury]] jsme přinesli podivnou krystalickou houbu; [[Gertruda]] musí potvrdit, zda jde o hledaný cíl
-- [[Identifikovat žezlo z portálové síně]]: [[Gertruda]] se na to vykašlala, žezlo má dál [[Feldon Lastfeast|Feldon]] a hledáme, kdo ho prozkoumá
-- [[Vyšetřit vraždy v dolech]]: s [[Aberot Thalvar|Aberotem]] a [[Treja|Trejou]] máme prozkoumat vraždu čtyř strážných
 - [[Pomoci nemocnému drakovi]]: dračí samec u severního jezera trpí stejnou chorobou jako dračice ze Sulthury
 
 ## Horké stopy
@@ -35,12 +35,14 @@ V hlubinách [[Sulthura|Sulthury]] jste Zhelxařiným zeleným krystalem uzavře
 - [[Děsivý sen]]
 - [[Dorgar]]
 - [[Ember Father]]
+- [[Zathral]]
+- [[Ulzareth]]
 - [[Sulthura]]
 - [[Zhelxara]]
 
 ## Doporučené vstupy
 
-- [[9. den]]: nejaktuálnější stav po návratu ze Sulthury a nové žádosti o pomoc v dolech
+- [[9. den]]: návrat ze Sulthury, bitva v portálové síni a průchod do vězení za portálem
 - [[denik/index|Deník]]: celý průběh kampaně po dnech
 - [[ukoly/index|Úkoly]]: otevřené i splněné questy
 - [[npc/index|NPC]]: důležité postavy ve světě

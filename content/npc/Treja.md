@@ -51,3 +51,5 @@ marker:
 - Získala tam další knihu a slíbila identifikovat žezlo, které si odnesl [[Feldon Lastfeast|Feldon]].
 - Ve [[9. den|9. dni]] ve vězení studovala oranžovou knihu s infernálními znaky. Tvrdí, že obsahuje něco, co chce získat i samo peklo; dočetla zatím ke straně 281.
 - Po potvrzení návštěvy posla z [[Imperium|Impéria]] souhlasila, že pomůže družině při výpravě do dolů. [[Aberot Thalvar|Aberot]] ji poté propustil.
+- Večer [[9. den|9. dne]] našla Rosa přede dveřmi boty, které vypadaly jako Trejiny. Když jí za ně Rosa děkovala, Treja ukázala na [[Ash]]; zřejmě se s nimi nerozloučila dobrovolně.
+- Sestoupila s námi a s Aberotem do portálové síně. Portálem na plošinu v nicotě prošla poslední, ale po tom, co spatřila, se vrátila zpět a portál za ní zhasl.

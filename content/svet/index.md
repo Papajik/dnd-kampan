@@ -17,3 +17,4 @@ title: Svět
 
 - [[svet/Primodiálové|Primodiálové]]
 - [[Ember Father]]
+- [[Zathral]]: pán šestého kruhu pekla spojený s děním v dolech

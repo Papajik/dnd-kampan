@@ -33,3 +33,4 @@ marker:
 - Ví o zapečetěné šachtě s impy v [[Doly u Glensdale|dolech]].
 - Nemá rád [[Treja|Treju]], ale zároveň si nemyslí, že by vesnici zradila.
 - Řekl nám, že [[Garzak]] umí dostat zboží do vesnice, ale nikdo neví jak.
+- Ve [[9. den|9. dni]] byl u [[Doly u Glensdale|dolů]] s Aberotem a čtyřmi vojáky, když jsme se chystali k sestupu.

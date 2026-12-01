@@ -19,6 +19,7 @@ aliases:
 ## Pozorování družiny
 
 - Ve [[6. den|6. dni]] jsme v portálové síni narazili na dva juggernauty po boku [[Dorgar]]a. Podobali se protivníkovi, kterého jsme porazili už v předchozí místnosti.
+- V [[9. den|9. dni]] vylezli další dva juggernauti z portálů v téže síni spolu s [[Imp|impy]], dvěma sesilateli a ravagerem.
 
 ## Vazby
 
@@ -28,3 +29,4 @@ aliases:
 ## Výskyt v kampani
 
 - [[6. den]]: dva juggernauti v portálové síni.
+- [[9. den]]: dva juggernauti z portálů v portálové síni.

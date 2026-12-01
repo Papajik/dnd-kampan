@@ -35,3 +35,4 @@ Přehled důležitých nehráčských postav podle toho, jakou roli hrají v př
 - [[Dorgar]]
 - [[Ibrahim]]
 - [[Zhelxara]]: nehmotná entita, která nás v Sulthuře požádala o uzavření trhliny
+- [[Ulzareth]]: bytost z vězení za portálem v dolech, která chce osvobodit

@@ -28,3 +28,5 @@ Doly poblíž [[Glensdale]], kvůli kterým má vesnice dlouhou hornickou histor
 - Dorgara a jeho přisluhovače jsme v portálové síni porazili; portál zůstal zavřený.
 - [[Aberot Thalvar|Aberot]] nám po výpravě zakázal chodit do dolů.
 - Ve [[9. den|9. dni]] našla střídající hlídka těla čtyř Aberotových strážných. Aberot nás požádal, abychom s ním a [[Treja|Trejou]] doly prozkoumali.
+- Večer [[9. den|9. dne]] se v portálové síni otevřel portál i několik dalších kolem něj. Vyšli z nich [[Imp|impové]], [[Berserker|juggernauti]], dva sesilatelé a ravager; porazili jsme je.
+- Jméno vyluštěné z nápisu na portálu otevřelo průchod na plošinu vznášející se v nicotě, kde je třemi řetězy ke třem pilířům spoutaný ohnivý stín. Po návratu [[Treja|Treji]] portál zhasl.

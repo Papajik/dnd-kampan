@@ -51,3 +51,5 @@ marker:
 - Dříve patřil k řádu _Oath of Glory_. Po neúspěšné výpravě, z níž se vrátil jako jediný, porušil přísahu a odešel do Glensdale jako horník.
 - Potvrdil návštěvu posla z [[Imperium|Impéria]], který nabízel obnovu vesnice.
 - Souhlasil s propuštěním [[Treja|Treji]], pokud se přidá k výpravě do dolů.
+- Večer [[9. den|9. dne]] nás u dolů ujistil, že nás už nepodezírá, a každému z nás dal dva lektvary léčení.
+- Sestoupil s námi do portálové síně a nahlas přečetl vyluštěné jméno, které otevřelo portál. Prošel s námi na plošinu v nicotě a velmi se rozzlobil na [[Treja|Treju]], když utekla zpět.

@@ -119,3 +119,4 @@ Stal se kurýrem a notářem posledních slov. Když někdo stojí na prahu, Fel
 - Ve [[5. den|5. dni]] při infiltraci [[Tábor Black Skulls|Tábora Black Skulls]] zabil vojáka na latríně.
 - Jeho brk, Poslední pírko, po některých zabitích zapisuje podivné výpovědi mrtvých.
 - Ve [[9. den|9. dni]] padl v boji v podzemí Sulthury a družina ho oživila svitkem _revivify_.
+- Ve [[9. den|9. dni]] vyluštil nápis na portálu v [[Doly u Glensdale|dolech]] už dříve po večerech; ostatním při luštění jen nenápadně pomohl.

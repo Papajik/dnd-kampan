@@ -27,7 +27,9 @@ Přehled peněz, odměn a důležitých věcí, které družina získala, prodal
 | Krystalická houba ze Sulthury               | [[Rose Klamzila\|Rosa]]                                      | [[9. den]], viz [[Zázračná houba]] |
 | Obsidián (asi 1 kg)                         | Družina                                                      | [[9. den]]                         |
 | Mapa okolí od [[Garzak]]a                   | Družina, objednal ji [[Omarson]]                             | [[6. den]]                         |
-| [[Žezlo z portálové síně]]                  | [[Feldon Lastfeast\|Feldon]] (zatím neidentifikované)        | [[6. den]]                         |
+| [[Žezlo z portálové síně]]                  | [[Omarson]] (napojený), dříve [[Feldon Lastfeast\|Feldon]]    | [[9. den]], nalezeno v [[6. den]]  |
+| 2× _potion of healing_ na osobu             | Každý člen družiny, od [[Aberot Thalvar\|Aberota]]            | [[9. den]]                         |
+| Boty, nejspíš Trejiny                       | [[Rose Klamzila\|Rosa]]                                      | [[9. den]]                         |
 
 ## Svěřené a zapůjčené věci
 

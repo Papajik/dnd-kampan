@@ -5,7 +5,7 @@ stav: aktivní
 ---
 
 > [!todo] Aktuální stav
-> Po odpočinku máme s [[Aberot Thalvar|Aberotem]] a [[Treja|Trejou]] sestoupit do [[Doly u Glensdale|dolů]] a zjistit, kdo zabil čtyři strážné.
+> S [[Aberot Thalvar|Aberotem]] jsme prošli portálem z [[Doly u Glensdale|dolů]] na plošinu v nicotě. Portál za námi zhasl a [[Ulzareth]] po nás chce osvobození.
 
 ## Zadání
 
@@ -24,9 +24,13 @@ Zjistit příčinu smrti čtyř Aberotových strážných nalezených v dolech a
 ## Historie
 
 - Ve [[9. den|9. dni]] Aberot požádal družinu o pomoc poté, co střídající hlídka našla čtyři rozsekané strážné.
+- Večer jsme v portálové síni odrazili útok z několika portálů a vyluštili nápis na hlavním portálu. Ash zjistila, že dění souvisí se [[Zathral]]em.
+- Vyluštěné jméno otevřelo portál na plošinu v nicotě. [[Treja]] utekla zpět a portál zhasl; před námi se zjevila bytost [[Ulzareth]].
 
 ## Stopy a souvislosti
 
 - [[Treja]]
 - [[Dorgar]]
 - [[Imp]]
+- [[Zathral]]
+- [[Ulzareth]]
